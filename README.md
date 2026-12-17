@@ -1,4 +1,4 @@
-# 🌀 Project Light
+# Project Light
 
 Simple Reverse Raycasting in C++ with SDL2
 
@@ -7,27 +7,27 @@ It serves as a minimal, educational example of how to simulate simple raycasting
 
 ---
 
-## 📸 Demo
+##  Demo
 
 ![Raycasting Demo](assets/demo.gif)
 
 ---
 
-## 🔧 Features
+##  Features
 
 - Basic 2D reverse raycasting logic
 - Visual output using SDL2
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
-### 📦 Requirements
+### Requirements
 
 - C++17 or higher
 - [SDL2](https://www.libsdl.org/) installed
 
-### 🛠️ Building
+### Building
 
 Make sure SDL2 is properly installed and accessible on your system.
 
